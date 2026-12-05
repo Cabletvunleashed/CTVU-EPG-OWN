@@ -1,0 +1,44 @@
+{
+ "built_at": "2026-12-05T19:25:03+00:00",
+ "provider_streams": 57782,
+ "grab_map_entries": 3992,
+ "name_hints": 266,
+ "ignored_provider_tags": {
+  "TS": 421
+ },
+ "streams_by_listing_type": {
+  "placeholder": 40434,
+  "free:name": 4325,
+  "provider:id": 6056,
+  "grab:map": 3089,
+  "provider:name": 1341,
+  "copy:provider": 288,
+  "free:name(app)": 293,
+  "native:map": 308,
+  "copy:grab": 25,
+  "hint:free": 231,
+  "copy:free": 22,
+  "hint:provider": 32,
+  "free:name(country fix)": 15,
+  "provider:name(country fix)": 10
+ },
+ "copies_by_source_method": {
+  "provider:id": 278,
+  "grab:map": 25,
+  "hint:free": 3,
+  "free:name(app)": 14,
+  "free:name": 5,
+  "provider:name": 9,
+  "hint:provider": 1
+ },
+ "unique_stream_names": 56469,
+ "guide_channels_real": 7822,
+ "guide_channels_placeholder": 38567,
+ "placeholder_events": 3853,
+ "programmes_real": 342233,
+ "programmes_placeholder": 200099,
+ "xml_mb": 199.9,
+ "problems": [],
+ "gz_mb": 23.3,
+ "seconds": 103.7
+}

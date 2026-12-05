@@ -1,0 +1,26 @@
+{
+ "now": "2026-12-05T17:33:11+00:00",
+ "result": "carried",
+ "channels_carried": 16,
+ "programmes_kept": 266,
+ "head_gap_channels": 26,
+ "head_gap_programmes": 45,
+ "ids": [
+  "g.airtelxstream.in.mh1news.in",
+  "g.airtelxstream.in.zeecinema.in",
+  "g.elcinema.com.alnahar.eg",
+  "g.elcinema.com.mbc3.ae",
+  "g.elcinema.com.mbc5.ae",
+  "g.mi.tv.premiereclubes.br",
+  "g.mujtvprogram.cz.viasatexplore.cz",
+  "g.osn.com.fatafeat.ae",
+  "g.osn.com.osnyahalaaflam.ae",
+  "g.tv-programme.telecablesat.fr.tv5mondeeurope.fr",
+  "g.tv.blue.ch.mysports7.ch",
+  "g.tv.blue.ch.mysports8.ch",
+  "g.tv.blue.ch.mysports9.ch",
+  "g.tv.nu.tv4motor.se",
+  "g.tvpassport.com.msg2.us",
+  "g.tvplus.com.tr.ekoturk.tr"
+ ]
+}
