@@ -1,0 +1,29 @@
+{
+ "now": "2026-12-06T07:37:48+00:00",
+ "result": "carried",
+ "channels_carried": 19,
+ "programmes_kept": 868,
+ "head_gap_channels": 24,
+ "head_gap_programmes": 207,
+ "ids": [
+  "g.airtelxstream.in.aryantvnational.in",
+  "g.airtelxstream.in.brknews.in",
+  "g.airtelxstream.in.zeecinema.in",
+  "g.elcinema.com.mbc3.ae",
+  "g.elcinema.com.mbcmasrdrama.sa",
+  "g.gatotv.com.skysports16.mx",
+  "g.gatotv.com.skysports24.mx",
+  "g.gatotv.com.teleformula.mx",
+  "g.osn.com.mbcmood.sa",
+  "g.osn.com.osnyahalaaflam.ae",
+  "g.starhubtvplus.com.anc.ph",
+  "g.tv.dir.bg.disneychannel.bg",
+  "g.tv.dir.bg.nickelodeon.bg",
+  "g.tv.dir.bg.nickjr.bg",
+  "g.tv.dir.bg.tv1.bg",
+  "g.tv.dir.bg.vivacomarena.bg",
+  "g.tvpassport.com.msg2.us",
+  "g.tvplus.com.tr.htsportv.tr",
+  "g.tvplus.com.tr.sozcutv.tr"
+ ]
+}
