@@ -1,0 +1,418 @@
+{
+ "airtelxstream.in": {
+  "ok": 1798273477,
+  "programmes": 4079,
+  "seconds": 9
+ },
+ "alexastream.kanal8.mk": {
+  "ok": 1798273477,
+  "programmes": 52,
+  "seconds": 2
+ },
+ "anteltv.com.uy": {
+  "last_fail": "0 programmes"
+ },
+ "bein.com": {
+  "ok": 1798273477,
+  "programmes": 83,
+  "seconds": 2
+ },
+ "canalplus.com": {
+  "ok": 1798273477,
+  "programmes": 314,
+  "seconds": 6
+ },
+ "cgates.lt": {
+  "ok": 1798273477,
+  "programmes": 76,
+  "seconds": 4
+ },
+ "chaines-tv.orange.fr": {
+  "last_fail": "0 programmes"
+ },
+ "clickthecity.com": {
+  "last_fail": "0 programmes"
+ },
+ "dishtv.in": {
+  "ok": 1798273477,
+  "programmes": 965,
+  "seconds": 4
+ },
+ "distro.tv": {
+  "last_fail": "0 programmes"
+ },
+ "dsmart.com.tr": {
+  "last_fail": "0 programmes"
+ },
+ "dstv.com": {
+  "ok": 1798273477,
+  "programmes": 64,
+  "seconds": 21
+ },
+ "elcinema.com": {
+  "ok": 1798273477,
+  "programmes": 118,
+  "seconds": 3
+ },
+ "epg.iptvx.one": {
+  "ok": 1798273477,
+  "programmes": 453,
+  "seconds": 13
+ },
+ "epgmaster.com": {
+  "last_fail": "0 programmes"
+ },
+ "foxsports.com.au": {
+  "last_fail": "0 programmes"
+ },
+ "frikanalen.no": {
+  "last_fail": "0 programmes"
+ },
+ "galamtv.kz": {
+  "last_fail": "0 programmes"
+ },
+ "gatotv.com": {
+  "ok": 1798273477,
+  "programmes": 1002,
+  "seconds": 3
+ },
+ "gigatv.3bbtv.co.th": {
+  "last_fail": "0 programmes",
+  "ok": 1796541927,
+  "programmes": 23,
+  "seconds": 2
+ },
+ "guida.tv": {
+  "last_fail": "0 programmes"
+ },
+ "i.mjh.nz": {
+  "ok": 1798273477,
+  "programmes": 861,
+  "seconds": 8
+ },
+ "ipko.tv": {
+  "ok": 1798273477,
+  "programmes": 679,
+  "seconds": 3
+ },
+ "m.tv.sms.cz": {
+  "last_fail": "0 programmes"
+ },
+ "magticom.ge": {
+  "last_fail": "0 programmes"
+ },
+ "maxtvgo.mk": {
+  "last_fail": "0 programmes"
+ },
+ "melita.com": {
+  "ok": 1798273477,
+  "programmes": 69,
+  "seconds": 2
+ },
+ "meo.pt": {
+  "ok": 1798273477,
+  "programmes": 599,
+  "seconds": 4
+ },
+ "mi.tv": {
+  "ok": 1798273477,
+  "programmes": 1833,
+  "seconds": 3
+ },
+ "mon-programme-tv.be": {
+  "last_fail": "0 programmes",
+  "ok": 1798248050,
+  "programmes": 293,
+  "seconds": 4
+ },
+ "movistarplus.es": {
+  "ok": 1798273477,
+  "programmes": 217,
+  "seconds": 5
+ },
+ "mujtvprogram.cz": {
+  "ok": 1798273477,
+  "programmes": 147,
+  "seconds": 4
+ },
+ "neo.io": {
+  "ok": 1798273477,
+  "programmes": 298,
+  "seconds": 3
+ },
+ "nostv.pt": {
+  "ok": 1798273477,
+  "programmes": 75,
+  "seconds": 3
+ },
+ "novasports.gr": {
+  "last_fail": "0 programmes"
+ },
+ "nowplayer.now.com": {
+  "ok": 1798273477,
+  "programmes": 41,
+  "seconds": 6
+ },
+ "nuevosiglo.com.uy": {
+  "last_fail": "0 programmes",
+  "ok": 1798223076,
+  "programmes": 36,
+  "seconds": 7
+ },
+ "nzxmltv.com": {
+  "ok": 1798273477,
+  "programmes": 41,
+  "seconds": 6
+ },
+ "ontvtonight.com": {
+  "ok": 1798273477,
+  "programmes": 411,
+  "seconds": 3
+ },
+ "opto.sic.pt": {
+  "last_fail": "0 programmes",
+  "ok": 1797801865,
+  "programmes": 2,
+  "seconds": 2
+ },
+ "orangetv.orange.es": {
+  "ok": 1798273477,
+  "programmes": 1158,
+  "seconds": 7
+ },
+ "osn.com": {
+  "ok": 1798273477,
+  "programmes": 90,
+  "seconds": 41
+ },
+ "play.tv": {
+  "ok": 1798273477,
+  "programmes": 45,
+  "seconds": 2
+ },
+ "programacion-tv.elpais.com": {
+  "ok": 1798273477,
+  "programmes": 111,
+  "seconds": 2
+ },
+ "programetv.ro": {
+  "ok": 1798273477,
+  "programmes": 1638,
+  "seconds": 6
+ },
+ "programtv.onet.pl": {
+  "ok": 1798273477,
+  "programmes": 1881,
+  "seconds": 63
+ },
+ "reportv.com.ar": {
+  "last_fail": "timed out after 150s",
+  "ok": 1798248050,
+  "programmes": 197,
+  "seconds": 117
+ },
+ "roya-tv.com": {
+  "ok": 1798273477,
+  "programmes": 1073,
+  "seconds": 5
+ },
+ "sat.tv": {
+  "last_fail": "0 programmes"
+ },
+ "shahid.mbc.net": {
+  "ok": 1798273477,
+  "programmes": 176,
+  "seconds": 2
+ },
+ "siba.com.co": {
+  "ok": 1798273477,
+  "programmes": 494,
+  "seconds": 3
+ },
+ "singtel.com": {
+  "ok": 1798273477,
+  "programmes": 224,
+  "seconds": 3
+ },
+ "sky.co.nz": {
+  "last_fail": "0 programmes"
+ },
+ "sky.com": {
+  "ok": 1798273477,
+  "programmes": 990,
+  "seconds": 4
+ },
+ "snrt.ma": {
+  "last_fail": "0 programmes"
+ },
+ "superguidatv.it": {
+  "ok": 1798273477,
+  "programmes": 261,
+  "seconds": 4
+ },
+ "tapdmv.com": {
+  "last_fail": "0 programmes"
+ },
+ "tataplay.com": {
+  "ok": 1798273477,
+  "programmes": 394,
+  "seconds": 3
+ },
+ "teleboy.ch": {
+  "last_fail": "0 programmes",
+  "ok": 1797852284,
+  "programmes": 352,
+  "seconds": 2
+ },
+ "telenet.tv": {
+  "ok": 1798273477,
+  "programmes": 191,
+  "seconds": 5
+ },
+ "turksatkablo.com.tr": {
+  "last_fail": "0 programmes"
+ },
+ "tv-programme.telecablesat.fr": {
+  "ok": 1798273477,
+  "programmes": 82,
+  "seconds": 14
+ },
+ "tv.blue.ch": {
+  "ok": 1798273477,
+  "programmes": 3085,
+  "seconds": 6
+ },
+ "tv.dir.bg": {
+  "ok": 1798273477,
+  "programmes": 1847,
+  "seconds": 63
+ },
+ "tv.mail.ru": {
+  "last_fail": "0 programmes"
+ },
+ "tv.movistar.com.pe": {
+  "ok": 1798273477,
+  "programmes": 96,
+  "seconds": 7
+ },
+ "tv.post.lu": {
+  "ok": 1798273477,
+  "programmes": 23,
+  "seconds": 3
+ },
+ "tv.sfr.fr": {
+  "ok": 1798273477,
+  "programmes": 1680,
+  "seconds": 8
+ },
+ "tv.trueid.net": {
+  "ok": 1798273477,
+  "programmes": 26,
+  "seconds": 8
+ },
+ "tv24.se": {
+  "last_fail": "0 programmes",
+  "ok": 1798248050,
+  "programmes": 1732,
+  "seconds": 63
+ },
+ "tv2go.t-2.net": {
+  "ok": 1798273477,
+  "programmes": 773,
+  "seconds": 3
+ },
+ "tvcesoir.fr": {
+  "last_fail": "0 programmes"
+ },
+ "tvgids.nl": {
+  "ok": 1798273477,
+  "programmes": 348,
+  "seconds": 3
+ },
+ "tvguide.com": {
+  "ok": 1798273477,
+  "programmes": 253,
+  "seconds": 5
+ },
+ "tvhebdo.com": {
+  "ok": 1798273477,
+  "programmes": 468,
+  "seconds": 4
+ },
+ "tvheute.at": {
+  "ok": 1798273477,
+  "programmes": 171,
+  "seconds": 3
+ },
+ "tvmusor.hu": {
+  "last_fail": "0 programmes"
+ },
+ "tvpassport.com": {
+  "ok": 1798273477,
+  "programmes": 876,
+  "seconds": 4
+ },
+ "tvplus.com.tr": {
+  "ok": 1798273477,
+  "programmes": 146,
+  "seconds": 4
+ },
+ "vidio.com": {
+  "last_fail": "0 programmes",
+  "ok": 1797827093,
+  "programmes": 48,
+  "seconds": 2
+ },
+ "visionplus.id": {
+  "ok": 1798273477,
+  "programmes": 605,
+  "seconds": 4
+ },
+ "vrt.be": {
+  "ok": 1798273477,
+  "programmes": 25,
+  "seconds": 3
+ },
+ "watch.whaletvplus.com": {
+  "last_fail": "0 programmes",
+  "ok": 1795361126,
+  "programmes": 64,
+  "seconds": 3
+ },
+ "wavve.com": {
+  "last_fail": "0 programmes"
+ },
+ "web.magentatv.de": {
+  "ok": 1798273477,
+  "programmes": 2470,
+  "seconds": 7
+ },
+ "webtv.delta.nl": {
+  "ok": 1798273477,
+  "programmes": 1684,
+  "seconds": 30
+ },
+ "worldfishingnetwork.com": {
+  "ok": 1798273477,
+  "programmes": 77,
+  "seconds": 2
+ },
+ "xumo.tv": {
+  "ok": 1798273477,
+  "programmes": 26,
+  "seconds": 2
+ },
+ "zap.co.ao": {
+  "last_fail": "0 programmes"
+ },
+ "zee5.com": {
+  "ok": 1798273477,
+  "programmes": 95,
+  "seconds": 3
+ },
+ "ziggogo.tv": {
+  "ok": 1798273477,
+  "programmes": 175,
+  "seconds": 4
+ }
+}
